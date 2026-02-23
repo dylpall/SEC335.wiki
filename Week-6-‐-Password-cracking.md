@@ -42,9 +42,7 @@ The password field (`$algorithm$salt$hash`) breaks down as:
 | `$1$` | MD5                                        |
 | `$5$` | SHA-256                                    |
 | `$6$` | SHA-512                                    |
-| `$y$` | yescrypt (modern default on newer distros) |
-
-> 📖 Reference for algorithm codes: [Passlib Modular Crypt Format](https://passlib.readthedocs.io/en/stable/modular_crypt_format.html)
+| `$y$` | yescrypt                                   |
 
 The `$6$` prefix in the shire lab's shadow file indicates **SHA-512**.
 
@@ -123,12 +121,10 @@ To verify a mode number: `hashcat -h | grep 1800` → outputs `sha512crypt $6$, 
 
 ## Deliverable 9 — Password Reflections
 
-This lab made the fragility of passwords concrete in a way that theory doesn't. When you have the shadow file, cracking isn't a question of *if* — it's a question of how long your wordlist takes.
+This lab made passwords very structured when you have the shadow file, cracking isn't a question of *if* more how long your wordlist takes.
 
-**Challenges encountered:** Getting the JtR wordlist sizing right was the trickiest part. Running a broad wordlist against SHA-512 hashes on a Kali VM with no GPU is painfully slow. The fix — trimming down to targeted mangled lists from the Week 5 cewl/rsmangler workflow — translates directly here. Specificity beats scale every time.
+**What wasn't immediately obvious:** The relationship between the `$6$` prefix in the shadow file and the `-m 1800` flag in hashcat isn't intuitive. The algorithm identifier in the shadow file and the hashcat mode number are completely separate naming schemes for the same algorithm. It's easy to run hashcat against the wrong mode and get zero results with no real error message.
 
-**What wasn't immediately obvious:** The relationship between the `$6$` prefix in the shadow file and the `-m 1800` flag in hashcat isn't intuitive. The algorithm identifier in the shadow file and the hashcat mode number are completely separate naming schemes for the same algorithm. It's easy to run hashcat against the wrong mode and get zero results with no real error message. The [Passlib reference](https://passlib.readthedocs.io/en/stable/modular_crypt_format.html) is the cleanest resource for mapping between them.
+**On password generators and managers:** Every hash cracked in this exercise came from a password rooted in personal information character names, places, hobbies scraped straight from a biography page. A password manager generates strings like `T#9kLmvX2@wq` that don't appear in any wordlist and can't be constructed from a cewl crawl of your online presence. The Week 5 attack only worked because users chose memorable, personal passwords. A randomly generated 16-character password would have survived the same wordlist approach entirely intact, and even a direct SHA-512 crack against rockyou wouldn't touch it.
 
-**On password generators and managers:** This lab makes a compelling case for both. Every hash cracked in this exercise came from a password rooted in personal information — character names, places, hobbies scraped straight from a biography page. A password manager generates strings like `T#9kLmvX2@wq` that don't appear in any wordlist and can't be constructed from a cewl crawl of your online presence. The Week 5 attack only worked because users chose memorable, personal passwords. A randomly generated 16-character password would have survived the same wordlist approach entirely intact, and even a direct SHA-512 crack against rockyou wouldn't touch it.
-
-The broader lesson: password reuse combined with personal information is catastrophic. One compromised system with weak shadow hashes cascades into every account sharing the same password — exactly what the loot table from Deliverable 7 maps out for future exploitation.
+The broader lesson: password reuse combined with personal information is chaotic. One compromised system with weak shadow hashes can result into every account sharing the same password and exactly what my table from Deliverable 7 maps out for future exploitation.
