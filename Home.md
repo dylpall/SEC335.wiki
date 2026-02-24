@@ -11,3 +11,5 @@
 # [Week 5 - Password Cracking](https://github.com/dylpall/SEC335/wiki/Week-5-%E2%80%90-Password-Guessing)
 
 # [Week 6 - Password Cracking cont.](https://github.com/dylpall/SEC335/wiki/Week-6-%E2%80%90-Password-cracking-cont.)
+
+# [Week 7 - File Upload Vulnerabilities](https://github.com/dylpall/SEC335/wiki/Week-7-%E2%80%90--File-Upload-Vulnerabilities,-WebShells,-and-Database)
