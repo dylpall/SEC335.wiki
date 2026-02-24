@@ -178,6 +178,9 @@ hashcat -m 12100 -a 0 -w 3 -o pippincracked.txt hash.txt rockyoushort.txt
 
 <img width="624" height="134" alt="image" src="https://github.com/user-attachments/assets/d51813b4-8f08-4267-8131-ea9edd448d70" />
 
+The password was palentir for the mysql user Pippin
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/31de7976-1564-4baf-a79e-437aad0bbb2b" />
+
 ---
 
 ## Challenge: Reverse Shell
