@@ -184,6 +184,9 @@ The password was `palentir` for the mysql user Pippin
 Now you can login on the webpage, i created a sample page because I was the first to login :D
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/24e4336d-7824-47a7-ae01-c35ff916b3d3" />
 
+We can also login to root using `ssh 10.0.5.25` and use `palentir` as the password.
+<img width="727" height="246" alt="image" src="https://github.com/user-attachments/assets/b29d37cb-7e5d-468e-a709-b873b48abe2e" />
+
 ---
 
 ## Challenge: Reverse Shell
