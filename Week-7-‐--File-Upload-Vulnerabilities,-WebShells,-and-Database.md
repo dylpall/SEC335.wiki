@@ -158,9 +158,13 @@ I made a new file called hash.txt which it's contents looked like this:
 
 `sha512:30000:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg==`
 
-Also, in the interest of time I used our professor's hint to shorten the rockyou.txt list down significantly, they said the password begins with a lowercase p so I ran:
+<img width="636" height="68" alt="image" src="https://github.com/user-attachments/assets/8af03ee1-e253-41fe-a1c6-228ab138cb8b" />
 
-`grep '^p' rockyou.txt > rockyou1.txt`
+I used our professor's hint to shorten the rockyou.txt list down. The password begins with a lowercase p so I ran:
+
+`grep '^p' rockyou.txt > rockyoushort.txt`
+
+<img width="369" height="73" alt="image" src="https://github.com/user-attachments/assets/417e295c-4361-47ec-b751-660e0feaab6c" />
 
 ---
 
@@ -169,8 +173,10 @@ Also, in the interest of time I used our professor's hint to shorten the rockyou
 ### Step 9 — Crack the Hash with Hashcat
 ```bash
 # Crack with rockyoushort
-hashcat -m 12100 -a 0 -w 3 -o pippincracked.txt hash.txt rockyou1.txt
+hashcat -m 12100 -a 0 -w 3 -o pippincracked.txt hash.txt rockyoushort.txt
 ```
+
+<img width="624" height="134" alt="image" src="https://github.com/user-attachments/assets/d51813b4-8f08-4267-8131-ea9edd448d70" />
 
 ---
 
