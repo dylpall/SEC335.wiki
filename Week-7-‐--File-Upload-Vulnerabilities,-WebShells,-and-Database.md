@@ -182,7 +182,7 @@ The password was `palentir` for the mysql user Pippin
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/31de7976-1564-4baf-a79e-437aad0bbb2b" />
 
 Now you can login on the webpage, i created a sample page because I was the first to login :D
-<img width="1116" height="317" alt="image" src="https://github.com/user-attachments/assets/24e4336d-7824-47a7-ae01-c35ff916b3d3" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/24e4336d-7824-47a7-ae01-c35ff916b3d3" />
 
 ---
 
