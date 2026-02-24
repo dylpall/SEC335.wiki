@@ -15,6 +15,7 @@
 # [Week 7 - File Upload Vulnerabilities](https://github.com/dylpall/SEC335/wiki/Week-7-%E2%80%90--File-Upload-Vulnerabilities,-WebShells,-and-Database)
 
 
+
 ## Password Table
 | User | Password | Service |
 |---|---|---|
