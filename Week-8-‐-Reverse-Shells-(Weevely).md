@@ -22,3 +22,6 @@ Afterwards:
 I'm in.  
 From here you have complete access inside the server and are free to do whatever you want. Below I was able to cat the /etc/passwd file.  
 <img width="449" height="147" alt="image" src="https://github.com/user-attachments/assets/9db6ffdc-4053-453f-b961-122fea218ae5" />
+
+## Reflection
+This was a great tool to get familiar with, it helps a lot with getting familiar uploading weevely PHP agent to a target web server to get remote shell access to it. At first it was a bit confusing with navigating through but it is super simple.
