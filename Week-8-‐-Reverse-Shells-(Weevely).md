@@ -9,6 +9,10 @@ ftp anonymous@10.0.5.25 # then hit enter to login
 cd upload
 put webshell.php # your name of webshell you created
 ```
+<img width="724" height="81" alt="image" src="https://github.com/user-attachments/assets/7b8a4e17-8fa0-4e71-9705-f382ccf2be43" />
+<img width="405" height="210" alt="image" src="https://github.com/user-attachments/assets/fb41ae1d-ad9e-4f82-902e-8468828f62c9" />
+<img width="901" height="170" alt="image" src="https://github.com/user-attachments/assets/1a85b46b-4e1f-4c02-a425-2a82e6bf7b7f" />
+
 
 Afterwards:
 
