@@ -27,3 +27,10 @@ From here you have complete access inside the server and are free to do whatever
 This was a great tool to get familiar with, it helps a lot with getting familiar uploading weevely PHP agent to a target web server to get remote shell access to it. At first it was a bit confusing with navigating through but it is super simple.
 
 # Class Activity 8.2 - Web Shells
+
+We need to know how to take advantage of our shells. No matter where we upload them, here's how we can use them.
+```bash
+nc -nvlp 4449
+```
+`nvlp` is for netcat to not resolve specific domain names, activating verbose printing, listening and doing so on a specific port. We used 4449.
+
