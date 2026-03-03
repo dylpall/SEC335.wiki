@@ -25,3 +25,5 @@ From here you have complete access inside the server and are free to do whatever
 
 ## Reflection
 This was a great tool to get familiar with, it helps a lot with getting familiar uploading weevely PHP agent to a target web server to get remote shell access to it. At first it was a bit confusing with navigating through but it is super simple.
+
+# Class Activity 8.2 - Web Shells
