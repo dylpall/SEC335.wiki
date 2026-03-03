@@ -19,4 +19,6 @@ Afterwards:
 
 <img width="698" height="313" alt="image" src="https://github.com/user-attachments/assets/17735ea5-9d73-4284-8f9e-431c4092e1e3" />
 
-I'm in.
+I'm in.  
+From here you have complete access inside the server and are free to do whatever you want. Below I was able to cat the /etc/passwd file.
+<img width="449" height="147" alt="image" src="https://github.com/user-attachments/assets/9db6ffdc-4053-453f-b961-122fea218ae5" />
