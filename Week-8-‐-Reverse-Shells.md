@@ -75,4 +75,5 @@ The windows antivirus is superior so we have to disable it.
 5. Real time protection > SWITCH OFF
 
 Now run the netcat command in kali, then switch to windows and run the command above with the correct IP and port. You should not have access to your windows box from kali.
+
 <img width="446" height="151" alt="image" src="https://github.com/user-attachments/assets/752c7624-d65b-4668-8fc0-4020fde5e801" />
