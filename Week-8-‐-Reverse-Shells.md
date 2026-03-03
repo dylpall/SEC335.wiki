@@ -77,3 +77,8 @@ The windows antivirus is superior so we have to disable it.
 Now run the netcat command in kali, then switch to windows and run the command above with the correct IP and port. You should not have access to your windows box from kali.
 
 <img width="446" height="151" alt="image" src="https://github.com/user-attachments/assets/752c7624-d65b-4668-8fc0-4020fde5e801" />
+
+
+### Python!
+
+<img width="1133" height="77" alt="image" src="https://github.com/user-attachments/assets/b085a578-4d71-4792-991e-25e5c444cfc1" />
