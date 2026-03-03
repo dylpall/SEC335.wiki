@@ -207,3 +207,6 @@ Once in you have complete access to the system with minimal perms but you can fi
 # Assignment 7.1 Webshells
 
 <img width="514" height="473" alt="image" src="https://github.com/user-attachments/assets/5a67bbc0-cbac-4090-9294-795a9b429557" />
+<img width="666" height="227" alt="image" src="https://github.com/user-attachments/assets/52ab4c53-8f8b-4e6f-84da-28b4097aa7b4" />
+<img width="454" height="131" alt="image" src="https://github.com/user-attachments/assets/d6f32400-938b-44bb-9782-708cf23ed19d" />
+<img width="617" height="277" alt="image" src="https://github.com/user-attachments/assets/e70da3e1-77c7-4456-aede-a317158145a5" />
