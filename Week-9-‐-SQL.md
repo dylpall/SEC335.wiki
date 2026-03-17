@@ -7,12 +7,9 @@
 
 **MySQL was already installed changed to MariaDB so the command `mysql_secure_installation` has changed a bit**
 ```
-# Run through the MariaDB installation
-
 sudo mariadb-secure-installation
 
-
-Hit Enter for root pass
+Hit Enter for root password
 
 Unix Auth: N
 Change Root Pass: Y
