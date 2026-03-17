@@ -50,6 +50,9 @@ Reload privileges: Y
 <img width="956" height="463" alt="image" src="https://github.com/user-attachments/assets/e53c2b76-9075-46e7-add4-31a7651e94c7" />
 
 2.  Error condition when number of columns are exceeded
+<img width="958" height="463" alt="image" src="https://github.com/user-attachments/assets/29f111eb-8830-4f1c-8cd2-7662a798c80b" />
+<img width="958" height="463" alt="image" src="https://github.com/user-attachments/assets/29f111eb-8830-4f1c-8cd2-7662a798c80b" />
+
 3.  A Union select that displays your own value for login name and password
 4.  Another union that displays the mysql user and database
 5.  A union that dumps all the tables in the current database
