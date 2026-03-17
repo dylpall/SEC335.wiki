@@ -11,7 +11,8 @@
 
 sudo mariadb-secure-installation
 
-Enter for root pass
+
+Hit Enter for root pass
 
 Unix Auth: N
 Change Root Pass: Y
