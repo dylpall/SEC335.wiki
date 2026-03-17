@@ -110,11 +110,35 @@ Reload privileges: Y
 
 `sqlmap -u "http://127.0.0.1:8090/Less-1?id=1" -dump`
 
-
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d201f2bb-49ed-430e-8d15-e009f556a4ba" />
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/787a680c-23d4-4457-a958-0a676662127d" />
 
+---
 
 # Lab 9.2 - Exploiting Gloin
+
+**Target:** gloin.shire.org
+- We will run a nslookup on the host first
+
+`nslookup gloin.shire.org 10.0.5.22`
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b22f6ef3-43d3-42a8-abdd-d4de5f8fde56" />
+
+We find the target IP is 10.0.5.31.
+
+## Finding open ports
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/68c0d2d0-f42e-41f4-ab66-c724d3a3ae58" />
+
+**Results:**  
+SSH on port 22/tcp  
+SSL/HTTP on port 443/tcp  
+RDP on port 3389/tcp
+
+## Discovering Vulnerabilities
+
+Navigating to `https://10.0.5.31` brought me to a login page. Using the knowledge I learned from the last lab, we can use SQL injection to help us.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/580409a6-00e2-4eff-8826-3949364b0a85" />
 
