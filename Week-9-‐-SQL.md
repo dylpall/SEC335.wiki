@@ -29,6 +29,7 @@ Reload privileges: Y
 
 ### 3. Start a php web shell `sudo php -S 127.0.0.1:8090 -t .`
 **Make sure you run with sudo otherwise it will not work!**
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/eebc3e65-575e-450d-85fa-c127127f2c1c" />
 
 
@@ -43,3 +44,13 @@ Reload privileges: Y
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/30df177a-7a41-4345-83fb-9d015281f973" />
 
+
+### Deliverables 
+1.  Display the Login name and password for arbitrary user
+<img width="956" height="463" alt="image" src="https://github.com/user-attachments/assets/e53c2b76-9075-46e7-add4-31a7651e94c7" />
+
+2.  Error condition when number of columns are exceeded
+3.  A Union select that displays your own value for login name and password
+4.  Another union that displays the mysql user and database
+5.  A union that dumps all the tables in the current database
+6.  A union that dumps all the usernames and passwords
