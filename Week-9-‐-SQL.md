@@ -114,3 +114,7 @@ Reload privileges: Y
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d201f2bb-49ed-430e-8d15-e009f556a4ba" />
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/787a680c-23d4-4457-a958-0a676662127d" />
+
+
+# Lab 9.2 - Exploiting Gloin
+
