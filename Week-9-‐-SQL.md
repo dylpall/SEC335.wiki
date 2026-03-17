@@ -24,7 +24,9 @@ Reload privileges: Y
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3c35d28e-0104-43d0-8a5d-c6523aba553b" />
 
-### 3. Start a php web shell `sudo php -S 127.0.0.1:8090 -t .`
+### 3. Start a php web shell 
+
+`sudo php -S 127.0.0.1:8090 -t .`  
 **Make sure you run with sudo otherwise it will not work!**
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/eebc3e65-575e-450d-85fa-c127127f2c1c" />
@@ -139,3 +141,9 @@ Navigating to `https://10.0.5.31` brought me to a login page. Using the knowledg
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/580409a6-00e2-4eff-8826-3949364b0a85" />
 
+## Achieving a foothold
+I was able to successfully login by inserting `' OR '1'='1` into the box.  
+It logged me in under John D Smith
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/404794fe-86b9-43d8-923e-d338fa123ba0" />
+
+## Granting root privileges
