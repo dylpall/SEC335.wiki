@@ -14,7 +14,7 @@
 
 # [Week 7 - File Upload Vulnerabilities](https://github.com/dylpall/SEC335/wiki/Week-7-%E2%80%90--File-Upload-Vulnerabilities,-WebShells,-and-Database)
 
-
+# [Week 8 - Reverse Shells](https://github.com/dylpall/SEC335/wiki/Week-8-%E2%80%90-Reverse-Shells)
 
 ## Password Table
 | User | Password | Service |
