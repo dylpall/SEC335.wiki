@@ -27,7 +27,8 @@ Reload privileges: Y
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3c35d28e-0104-43d0-8a5d-c6523aba553b" />
 
-### 3. Start a php web shell `php -S 127.0.0.1:8090 -t .`
+### 3. Start a php web shell `sudo php -S 127.0.0.1:8090 -t .`
+**Make sure you run with `sudo` otherwise it will NOT work!**
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/eebc3e65-575e-450d-85fa-c127127f2c1c" />
 
 
