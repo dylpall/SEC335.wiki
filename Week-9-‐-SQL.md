@@ -155,3 +155,28 @@ So after entering this command into the search bar:
 
 <img width="623" height="162" alt="image" src="https://github.com/user-attachments/assets/b39e5fe2-04a2-42eb-9c23-d9f7df093a43" />
 
+After this part I was a little stuck, until it dawned on me that it was actually a hash value.
+<img width="1012" height="545" alt="image" src="https://github.com/user-attachments/assets/5f7b9835-94a8-4118-a0fe-408c0d651d96" />
+
+After cracking the hash I was then able to get the admin credentials.
+
+Earlier I found ssh was one of the ports open on this host, so we ssh into the administrator account with the password we cracked.
+
+<img width="540" height="281" alt="image" src="https://github.com/user-attachments/assets/2dcb0e92-b0f3-4a80-9581-2c73ed34f94b" />
+
+## User Flag
+```
+cd ..
+
+cd gloin
+
+cat .\user-flag.txt
+```
+<img width="452" height="557" alt="image" src="https://github.com/user-attachments/assets/0ad788e2-a366-46df-a099-f7910870dbba" />
+
+## Root Flag
+
+<img width="356" height="70" alt="image" src="https://github.com/user-attachments/assets/d24b4e33-03a6-4f32-9648-31229c314aee" />
+
+## How might the vulnerabilities be mitigated by the systems administrator and developer?
+
