@@ -18,6 +18,8 @@
 
 # [Week 9 - SQL](https://github.com/dylpall/SEC335/wiki/Week-9-%E2%80%90-SQL)
 
+---
+
 ## Password Table
 | User | Password | Service |
 |---|---|---|
