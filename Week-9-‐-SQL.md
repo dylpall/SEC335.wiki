@@ -181,3 +181,6 @@ cat .\user-flag.txt
 ## How might the vulnerabilities be mitigated by the systems administrator and developer?
 
 First by removing the default administrator account since that's how I initially gained access to this system. Most experienced attackers typically research the target operating system to identify known vulnerabilities. It's important to regularly update credentials whether they have elevated privileges or standard access. Strong and difficult passwords are critical for security. If you're running web applications ensure it's secure. In this case, the application's weak security measures allowed me to exploit SQL injection vulnerabilities and extract sensitive data that should have been protected.
+
+## Reflection
+This was not too difficult to attack, it had a lot of possible ways to approach and acquire admin access. It took a lot of researching to find common vulnerabilities within.
