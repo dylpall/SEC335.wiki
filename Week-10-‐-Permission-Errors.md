@@ -159,4 +159,4 @@ Then using week 7 php backdoor script I grabbed the file using the username and 
 
 Then using weevely I backdoored in
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/236a038d-1889-4f67-b4dc-671484677e13" />
+
