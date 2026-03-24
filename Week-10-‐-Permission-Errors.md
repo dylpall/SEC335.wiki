@@ -86,3 +86,7 @@ SSH into 10.0.17.200 with your cyber.local user and password: `ssh ____.____@cyb
 
 ### Deliverable 7
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/540f9aae-e9cb-4d24-976c-f0ba352ae0c5" />
+
+
+# Lab 10.2 - Exploiting Nancurinir
+
