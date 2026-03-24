@@ -147,3 +147,16 @@ Then searchsploit using file name:
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9c0c7bea-7b78-49c5-88e5-35c139280724" />
 
 Now we know the file path and can copy it to our directory to start!
+
+Ok so i started a web server with python on my system
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/85478169-aae9-4825-843c-887edc495f73" />
+
+Then using week 7 php backdoor script I grabbed the file using the username and password.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/be28cfce-1e97-49d9-8a87-6eae91399bf4" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/8fe4b0c6-b013-4374-9e13-1e3a5ec33016" />
+
+Then using weevely I backdoored in
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/236a038d-1889-4f67-b4dc-671484677e13" />
