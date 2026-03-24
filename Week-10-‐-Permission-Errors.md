@@ -90,3 +90,60 @@ SSH into 10.0.17.200 with your cyber.local user and password: `ssh ____.____@cyb
 
 # Lab 10.2 - Exploiting Nancurinir
 
+## Target
+nancurinir.shire.org
+
+## Target IP
+10.0.5.28  
+I found this from a previous lab
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/76614525-4699-42b1-a7e8-2720c1907c4a" />
+
+## Open Ports
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ce51f4de-539f-426b-b140-2caded3d1c41" />
+
+80/tcp http
+
+`nmap -sV 10.0.5.28`
+
+## Discovered Vulnerabilities
+I ran a directory buster on the target and found a directory under phpmyadmin.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7995f886-7726-4101-802a-e3ec64184b08" />
+
+After navigating to the page I was given a login with a username and password.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/574de8ab-a0e4-49e7-8042-e83a9464dd62" />
+
+## Achieving a foothold
+Ok logging in was super easy  
+**Username:** gandalf  
+**Password:** shallnotpass
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5ba0ec24-5169-4c75-9011-77a2d60158d6" />
+
+## Granting Root Access
+I extracted the database information and found the SHA of the root password
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b4976f5d-5318-4408-9427-8b4c0759ee9f" />
+
+Now using [crackstation](https://crackstation.net) I cracked the hash and found the password was `gandalfthewhite`
+
+Now we have to figure out how to use this username and password...
+
+Finding the verison of phpMyAdmin we know its on 4.8.1
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ca77cddf-6f1c-4d78-a283-39bc0df5920d" />
+
+After using `searchsploit` we can find known vulnerabilities with that version:
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/40f24ef1-3009-49c6-aebd-76eba855816d" />
+
+
+The one we will be looking at the is Remote Code Execution `php/webapps/50457.py`
+
+Then searchsploit using file name:
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9c0c7bea-7b78-49c5-88e5-35c139280724" />
+
+Now we know the file path and can copy it to our directory to start!
