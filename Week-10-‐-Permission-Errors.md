@@ -55,6 +55,11 @@ find / -perm -4000 -type f 2>/dev/null
 ```
 
 
+SSH into 10.0.17.200 with your cyber.local user and password: `ssh ____.____@cyber.local@10.0.17.200`
+
+
+
+
 ## Deliverables
 
 ### Deliverable 1
@@ -72,3 +77,12 @@ find / -perm -4000 -type f 2>/dev/null
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/00bc0b1c-4cc0-4115-9896-bdcacd68f0aa" />
 
 ### Deliverable 5
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3927b680-b7b2-4361-be92-deb1074c2135" />
+
+### Deliverable 6
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/bb31590a-f8a3-486a-8b94-e6d41488ebd6" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ea69f44f-0593-43c3-9d81-037e8b3dbec7" />
+
+### Deliverable 7
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/540f9aae-e9cb-4d24-976c-f0ba352ae0c5" />
