@@ -46,8 +46,29 @@ sudo ./effective_user
 root
 ```
 
+If **effective_user** file is owned by root, change it so champuser owns the file.  
+`sudo chown champuser:champuser effetive_user`
+
+If you are looking for your program you can run the following:
+```
+find / -perm -4000 -type f 2>/dev/null
+```
+
 
 ## Deliverables
 
 ### Deliverable 1
-<img width="456" height="238" alt="image" src="https://github.com/user-attachments/assets/c82fa637-f3ed-4996-afaa-fe596d2cc23f" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c82fa637-f3ed-4996-afaa-fe596d2cc23f" />
+
+### Deliverable 2
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/347bb412-3058-4d0d-a61a-d02e294d5dda" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/af060797-77a4-470c-b31c-537c99699133" />
+
+### Deliverable 3
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/07f61a88-b13f-4374-98d8-045ef6ade4cb" />
+
+### Deliverable 4
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/00bc0b1c-4cc0-4115-9896-bdcacd68f0aa" />
+
+### Deliverable 5
