@@ -148,7 +148,7 @@ Then searchsploit using file name:
 
 Now we know the file path and can copy it to our directory to start!
 
-Ok so i started a web server with python on my system
+Ok so i started a python web server on my system
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/85478169-aae9-4825-843c-887edc495f73" />
 
