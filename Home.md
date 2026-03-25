@@ -18,6 +18,8 @@
 
 # [Week 9 - SQL](https://github.com/dylpall/SEC335/wiki/Week-9-%E2%80%90-SQL)
 
+# [Week 10 - Permission Errors](https://github.com/dylpall/SEC335/wiki/Week-10-%E2%80%90-Permission-Errors)
+
 
 ## Password Table
 | User | Password | Service |
