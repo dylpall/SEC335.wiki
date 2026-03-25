@@ -153,3 +153,5 @@ Ok so i started a python web server on my system
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/85478169-aae9-4825-843c-887edc495f73" />
 
 <img width="277" height="67" alt="image" src="https://github.com/user-attachments/assets/cce0c6dc-31f5-4224-9333-1c79610feb65" />
+
+<img width="298" height="127" alt="image" src="https://github.com/user-attachments/assets/9fe4e5b3-cdf7-485e-a91c-783c3de954b4" />
