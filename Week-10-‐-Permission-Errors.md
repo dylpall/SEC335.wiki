@@ -179,3 +179,7 @@ ls
 cat root-flag.txt
 ```
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9fe4e5b3-cdf7-485e-a91c-783c3de954b4" />
+
+
+## Reflection
+This was a very lengthy lab, it took a lot of trial and error. Thankfull Furkan helped with the shell with bash otherwise I would not know how. My original idea did not work at all with trying to use the week 7 simple-backdoor php script to implement on the system.
