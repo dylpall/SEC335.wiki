@@ -32,6 +32,14 @@ Now upload the file within metasploit:
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7a840d37-1a01-4c49-adcb-d401ebe998d5" />
 
+Now enter back into `shell` and `cd /tmp` and you should see the dirty.c file (unless you change the name which I highly recommend).
+
+Run the commands below to setup the exploit:
+
+- It will ask you to create a new password for the account.
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/28f69630-cee6-4891-8f43-5a5aed14870f" />
 
+- Once you ran the commands you can `su firefart` (the new account it created) and you should have root priveleges.
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d68d5430-dd51-4fc8-94f7-a33017aa799e" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7340006b-c0b0-4a1e-ace8-f868a9d3c46a" />
+
