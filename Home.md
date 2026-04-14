@@ -20,6 +20,7 @@
 
 # [Week 10 - Permission Errors](https://github.com/dylpall/SEC335/wiki/Week-10-%E2%80%90-Permission-Errors)
 
+# [Week 11 - Metasploit](https://github.com/dylpall/SEC335/wiki/Week-11-%E2%80%90-Metasploit)
 
 ## Password Table
 | User | Password | Service |
